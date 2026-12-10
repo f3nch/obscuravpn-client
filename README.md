@@ -23,6 +23,18 @@ own internal team and doesn't apply to this fork, but it's kept as-is for refere
 
 Changes made in this fork, relative to upstream.
 
+### v1.188-f3nch.1
+
+- Synced with upstream v1.188, plus one later upstream commit. Upstream changes since v1.185
+  that affect macOS include:
+  - post-quantum key exchange for the tunnel
+  - port 53 is now tried last when choosing a relay port
+  - a clearer message when the account is inactive
+  - app settings stored in localStorage instead of cookies
+  - the config file is saved on a background thread
+- The fork's signing setup is kept in place of upstream's new Developer ID certificate.
+- The fork's DNS lock, location lock and UK-only changes are carried forward unchanged.
+
 ### v1.185-f3nch.1
 
 - Synced with upstream v1.185. Upstream's only other change restricts the debug bundle
