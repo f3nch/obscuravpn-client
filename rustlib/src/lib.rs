@@ -28,7 +28,7 @@ mod backoff_test;
 pub mod android;
 #[cfg(any(target_os = "macos", target_os = "ios"))]
 pub mod apple;
-mod cached_value;
+pub mod cached_value;
 mod constants;
 pub mod debug_bundle;
 mod dns;
@@ -42,3 +42,5 @@ pub mod os;
 pub mod positive_u31;
 mod wake_instant;
 mod wg_control_message_header;
+#[cfg(target_os = "windows")]
+pub mod windows;
