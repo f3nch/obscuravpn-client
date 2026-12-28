@@ -23,6 +23,15 @@ own internal team and doesn't apply to this fork, but it's kept as-is for refere
 
 Changes made in this fork, relative to upstream.
 
+### v1.189-f3nch.1
+
+- Synced with upstream v1.189. Upstream changes since v1.188 that affect macOS include:
+  - post-quantum WireGuard peers, negotiated the way Mullvad does
+  - the app recovers when its web view crashes, and starts the web view only when it's first
+    needed
+  - rustls updated to 0.23.48
+- The fork's DNS lock, location lock and UK-only changes are carried forward unchanged.
+
 ### v1.188-f3nch.1
 
 - Synced with upstream v1.188, plus one later upstream commit. Upstream changes since v1.185
