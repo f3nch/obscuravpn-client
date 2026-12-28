@@ -84,6 +84,7 @@ const appStatus: Omit<AppStatus, 'version' | 'accountId' | 'account'> = {
   localNetworkAccess: false,
   tailscaleBypass: false,
   wireguardBypass: false,
+  dnsLockConfigured: false,
 };
 
 const osStatus: Omit<OsStatusWVpnStatus, 'version' | 'internetAvailable' | 'osVpnStatus'> = {
